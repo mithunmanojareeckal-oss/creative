@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Unidentified human silhouette in dark surveillance feed">
+  <defs>
+    <radialGradient id="vignette" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#1e1e1e" stop-opacity="0.9"/>
+      <stop offset="52%" stop-color="#0b0b0b" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#030303" stop-opacity="1"/>
+    </radialGradient>
+    <radialGradient id="rimGlow" cx="50%" cy="28%" r="36%">
+      <stop offset="0%" stop-color="#dcdcdc" stop-opacity="0.28"/>
+      <stop offset="45%" stop-color="#6a6a6a" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="faceShadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#121212"/>
+      <stop offset="35%" stop-color="#040404"/>
+      <stop offset="100%" stop-color="#020202"/>
+    </linearGradient>
+    <linearGradient id="shoulderRim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#cfcfcf" stop-opacity="0.55"/>
+      <stop offset="15%" stop-color="#222222" stop-opacity="0.1"/>
+      <stop offset="85%" stop-color="#222222" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#cfcfcf" stop-opacity="0.55"/>
+    </linearGradient>
+    <filter id="grain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="7" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono" result="alphaNoise">
+        <feFuncA type="linear" slope="0.14"/>
+      </feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="alphaNoise" mode="screen"/>
+    </filter>
+    <filter id="softEdge">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+  </defs>
+
+  <!-- Deep surveillance backdrop -->
+  <rect width="600" height="800" fill="url(#vignette)"/>
+  <ellipse cx="300" cy="240" rx="220" ry="260" fill="url(#rimGlow)"/>
+
+  <!-- Subtle architectural vertical background bands -->
+  <g opacity="0.14">
+    <rect x="65" y="0" width="2" height="800" fill="#8a8a8a"/>
+    <rect x="180" y="0" width="1" height="800" fill="#555555"/>
+    <rect x="420" y="0" width="1" height="800" fill="#555555"/>
+    <rect x="535" y="0" width="2" height="800" fill="#8a8a8a"/>
+  </g>
+
+  <!-- Rim light halo behind head & shoulders -->
+  <path d="M300 128 C252 128 225 168 228 220 C230 258 248 286 266 306 L256 340 C205 352 128 386 98 446 L68 800 L532 800 L502 446 C472 386 395 352 344 340 L334 306 C352 286 370 258 372 220 C375 168 348 128 300 128 Z"
+        fill="none" stroke="#e5e5e5" stroke-width="5" opacity="0.35" filter="url(#softEdge)"/>
+
+  <!-- Main human silhouette facing camera, face obscured in pitch black -->
+  <path d="M300 132 C255 132 229 170 232 222 C234 258 250 286 268 306 L258 342 C206 355 130 390 100 450 L72 800 L528 800 L500 450 C470 390 394 355 342 342 L332 306 C350 286 366 258 368 222 C371 170 345 132 300 132 Z"
+        fill="url(#faceShadow)"/>
+
+  <!-- Subtle shoulder & collar rim highlights -->
+  <path d="M104 452 C134 394 206 360 258 346" fill="none" stroke="url(#shoulderRim)" stroke-width="2.5" opacity="0.65"/>
+  <path d="M496 452 C466 394 394 360 342 346" fill="none" stroke="url(#shoulderRim)" stroke-width="2.5" opacity="0.65"/>
+  <path d="M236 184 C244 146 270 134 300 134 C330 134 356 146 364 184" fill="none" stroke="#b8b8b8" stroke-width="1.6" opacity="0.4"/>
+
+  <!-- Obscured face / interference bar -->
+  <g opacity="0.55">
+    <rect x="242" y="198" width="116" height="3" fill="#292929"/>
+    <rect x="252" y="210" width="96" height="2" fill="#3a3a3a"/>
+    <rect x="236" y="220" width="128" height="4" fill="#141414"/>
+  </g>
+
+  <!-- Subtle CCTV horizontal scanlines -->
+  <g opacity="0.16" fill="#000000">
+    <rect y="40" width="600" height="2"/>
+    <rect y="80" width="600" height="1"/>
+    <rect y="120" width="600" height="2"/>
+    <rect y="160" width="600" height="1"/>
+    <rect y="200" width="600" height="2"/>
+    <rect y="240" width="600" height="1"/>
+    <rect y="280" width="600" height="2"/>
+    <rect y="320" width="600" height="1"/>
+    <rect y="360" width="600" height="2"/>
+    <rect y="400" width="600" height="1"/>
+    <rect y="440" width="600" height="2"/>
+    <rect y="480" width="600" height="1"/>
+    <rect y="520" width="600" height="2"/>
+    <rect y="560" width="600" height="1"/>
+    <rect y="600" width="600" height="2"/>
+    <rect y="640" width="600" height="1"/>
+    <rect y="680" width="600" height="2"/>
+    <rect y="720" width="600" height="1"/>
+    <rect y="760" width="600" height="2"/>
+  </g>
+
+  <!-- Film grain overlay -->
+  <rect width="600" height="800" fill="transparent" filter="url(#grain)"/>
+</svg>

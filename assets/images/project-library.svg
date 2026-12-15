@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Library Management System digital archive schematic">
+  <rect width="1200" height="675" fill="#050505"/>
+
+  <!-- Technical grid -->
+  <g stroke="#1b1b1b" stroke-width="1">
+    <line x1="0" y1="135" x2="1200" y2="135"/>
+    <line x1="0" y1="270" x2="1200" y2="270"/>
+    <line x1="0" y1="405" x2="1200" y2="405"/>
+    <line x1="0" y1="540" x2="1200" y2="540"/>
+    <line x1="200" y1="0" x2="200" y2="675"/>
+    <line x1="400" y1="0" x2="400" y2="675"/>
+    <line x1="600" y1="0" x2="600" y2="675"/>
+    <line x1="800" y1="0" x2="800" y2="675"/>
+    <line x1="1000" y1="0" x2="1000" y2="675"/>
+  </g>
+
+  <!-- Archive database blocks & rack columns -->
+  <g fill="none" stroke="#292929" stroke-width="2">
+    <rect x="90" y="85" width="310" height="505"/>
+    <rect x="445" y="85" width="310" height="505"/>
+    <rect x="800" y="85" width="310" height="505"/>
+  </g>
+
+  <!-- Catalog index bars -->
+  <g fill="#f4f4f4" opacity="0.72">
+    <rect x="120" y="130" width="180" height="12"/>
+    <rect x="120" y="160" width="240" height="6" opacity="0.4"/>
+    <rect x="120" y="180" width="210" height="6" opacity="0.3"/>
+    <rect x="120" y="220" width="140" height="10" fill="#00f0ff" opacity="0.8"/>
+    <rect x="120" y="255" width="250" height="6" opacity="0.35"/>
+    <rect x="120" y="275" width="190" height="6" opacity="0.25"/>
+    <rect x="120" y="330" width="250" height="28" fill="#141414" stroke="#00f0ff" stroke-width="1"/>
+    <rect x="120" y="385" width="220" height="6" opacity="0.35"/>
+    <rect x="120" y="405" width="170" height="6" opacity="0.25"/>
+  </g>
+
+  <!-- Central admin / student relational nodes -->
+  <g stroke="#00f0ff" stroke-width="1.5" opacity="0.75">
+    <rect x="485" y="150" width="230" height="90" fill="#0b0b0b"/>
+    <rect x="485" y="300" width="230" height="90" fill="#0b0b0b"/>
+    <rect x="485" y="450" width="230" height="90" fill="#0b0b0b"/>
+    <line x1="600" y1="240" x2="600" y2="300"/>
+    <line x1="600" y1="390" x2="600" y2="450"/>
+  </g>
+  <g fill="#00ff85" opacity="0.85">
+    <circle cx="515" cy="195" r="5"/>
+    <circle cx="515" cy="345" r="5"/>
+    <circle cx="515" cy="495" r="5"/>
+  </g>
+  <g fill="#f4f4f4" opacity="0.5">
+    <rect x="535" y="188" width="140" height="6"/>
+    <rect x="535" y="202" width="95" height="4"/>
+    <rect x="535" y="338" width="150" height="6"/>
+    <rect x="535" y="352" width="110" height="4"/>
+    <rect x="535" y="488" width="130" height="6"/>
+    <rect x="535" y="502" width="85" height="4"/>
+  </g>
+
+  <!-- Right column query waveform -->
+  <g stroke="#ff003c" stroke-width="2" fill="none" opacity="0.65">
+    <polyline points="830,360 865,360 885,290 915,430 945,250 975,390 1005,330 1035,360 1080,360"/>
+  </g>
+  <g fill="#8a8a8a" opacity="0.45">
+    <rect x="830" y="140" width="240" height="8"/>
+    <rect x="830" y="162" width="180" height="5"/>
+    <rect x="830" y="480" width="240" height="5"/>
+    <rect x="830" y="498" width="200" height="5"/>
+    <rect x="830" y="516" width="140" height="5"/>
+  </g>
+</svg>

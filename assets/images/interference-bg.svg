@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Digital signal interference texture">
+  <rect width="1600" height="900" fill="#050505"/>
+  <g opacity="0.35">
+    <rect x="0" y="90" width="1600" height="3" fill="#ff003c"/>
+    <rect x="200" y="94" width="900" height="2" fill="#00f0ff"/>
+    <rect x="0" y="240" width="1600" height="6" fill="#141414"/>
+    <rect x="420" y="242" width="760" height="2" fill="#f4f4f4"/>
+    <rect x="0" y="445" width="1600" height="12" fill="#0b0b0b"/>
+    <rect x="110" y="448" width="1200" height="3" fill="#00f0ff"/>
+    <rect x="300" y="452" width="950" height="2" fill="#ff003c"/>
+    <rect x="0" y="650" width="1600" height="4" fill="#a100ff" opacity="0.5"/>
+    <rect x="0" y="790" width="1600" height="2" fill="#f4f4f4" opacity="0.3"/>
+  </g>
+  <g stroke="#292929" stroke-width="1" fill="none" opacity="0.5">
+    <line x1="200" y1="0" x2="200" y2="900"/>
+    <line x1="800" y1="0" x2="800" y2="900"/>
+    <line x1="1400" y1="0" x2="1400" y2="900"/>
+    <circle cx="800" cy="450" r="280"/>
+    <circle cx="800" cy="450" r="380" stroke-dasharray="12 18"/>
+  </g>
+</svg>
